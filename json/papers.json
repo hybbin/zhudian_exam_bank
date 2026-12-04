@@ -1,0 +1,552 @@
+[
+  {
+    "paper_id": 4849620,
+    "course_id": 36,
+    "chapter_id": 840609,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2025年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:33:58"
+  },
+  {
+    "paper_id": 4849722,
+    "course_id": 36,
+    "chapter_id": 776673,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2024年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:52:15"
+  },
+  {
+    "paper_id": 4849725,
+    "course_id": 36,
+    "chapter_id": 703777,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2023年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:52:42"
+  },
+  {
+    "paper_id": 4849728,
+    "course_id": 36,
+    "chapter_id": 703778,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2022年（补考）注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:53:50"
+  },
+  {
+    "paper_id": 4849733,
+    "course_id": 36,
+    "chapter_id": 674799,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2022年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:54:50"
+  },
+  {
+    "paper_id": 4849735,
+    "course_id": 36,
+    "chapter_id": 601920,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2021年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:55:18"
+  },
+  {
+    "paper_id": 4849736,
+    "course_id": 36,
+    "chapter_id": 512035,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2020年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:55:46"
+  },
+  {
+    "paper_id": 4849738,
+    "course_id": 36,
+    "chapter_id": 463821,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2019年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:56:14"
+  },
+  {
+    "paper_id": 4849745,
+    "course_id": 36,
+    "chapter_id": 257935,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2018年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:56:43"
+  },
+  {
+    "paper_id": 4849749,
+    "course_id": 36,
+    "chapter_id": 170456,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2017年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:57:23"
+  },
+  {
+    "paper_id": 4849762,
+    "course_id": 36,
+    "chapter_id": 150949,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2016年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 03:59:39"
+  },
+  {
+    "paper_id": 4849767,
+    "course_id": 36,
+    "chapter_id": 99771,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2014年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:00:08"
+  },
+  {
+    "paper_id": 4849770,
+    "course_id": 36,
+    "chapter_id": 98988,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2013年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:00:37"
+  },
+  {
+    "paper_id": 4849773,
+    "course_id": 36,
+    "chapter_id": 98987,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2012年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:01:07"
+  },
+  {
+    "paper_id": 4849776,
+    "course_id": 36,
+    "chapter_id": 601950,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2011年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:02:00"
+  },
+  {
+    "paper_id": 4849791,
+    "course_id": 36,
+    "chapter_id": 601951,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2010年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:03:29"
+  },
+  {
+    "paper_id": 4849794,
+    "course_id": 36,
+    "chapter_id": 601952,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2009年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:03:58"
+  },
+  {
+    "paper_id": 4849797,
+    "course_id": 36,
+    "chapter_id": 601953,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2008年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:04:26"
+  },
+  {
+    "paper_id": 4849801,
+    "course_id": 36,
+    "chapter_id": 601949,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2007年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:04:55"
+  },
+  {
+    "paper_id": 4849802,
+    "course_id": 36,
+    "chapter_id": 601948,
+    "course_name": "公共基础",
+    "year": null,
+    "title": "2006年注册电气工程师《公共基础考试》真题",
+    "question_count": 120,
+    "created_at": "2026-09-21 04:05:22"
+  },
+  {
+    "paper_id": 4849807,
+    "course_id": 37,
+    "chapter_id": 803948,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2024年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:05:50"
+  },
+  {
+    "paper_id": 4849808,
+    "course_id": 37,
+    "chapter_id": 737109,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2023年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:06:05"
+  },
+  {
+    "paper_id": 4849810,
+    "course_id": 37,
+    "chapter_id": 703839,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2022年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:06:19"
+  },
+  {
+    "paper_id": 4849813,
+    "course_id": 37,
+    "chapter_id": 602085,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2021年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:06:33"
+  },
+  {
+    "paper_id": 4849817,
+    "course_id": 37,
+    "chapter_id": 524131,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2020年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:06:47"
+  },
+  {
+    "paper_id": 4849819,
+    "course_id": 37,
+    "chapter_id": 463818,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2019年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:07:01"
+  },
+  {
+    "paper_id": 4849820,
+    "course_id": 37,
+    "chapter_id": 292221,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2018年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:07:15"
+  },
+  {
+    "paper_id": 4849823,
+    "course_id": 37,
+    "chapter_id": 247766,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2017年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:07:29"
+  },
+  {
+    "paper_id": 4849824,
+    "course_id": 37,
+    "chapter_id": 151347,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2016年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:07:43"
+  },
+  {
+    "paper_id": 4849830,
+    "course_id": 37,
+    "chapter_id": 119104,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2014年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:08:20"
+  },
+  {
+    "paper_id": 4849838,
+    "course_id": 37,
+    "chapter_id": 119105,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2013年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:09:52"
+  },
+  {
+    "paper_id": 4849839,
+    "course_id": 37,
+    "chapter_id": 119106,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2012年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:10:06"
+  },
+  {
+    "paper_id": 4849842,
+    "course_id": 37,
+    "chapter_id": 119107,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2011年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:10:20"
+  },
+  {
+    "paper_id": 4849846,
+    "course_id": 37,
+    "chapter_id": 119108,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2010年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:10:34"
+  },
+  {
+    "paper_id": 4849848,
+    "course_id": 37,
+    "chapter_id": 539442,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2009年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:10:48"
+  },
+  {
+    "paper_id": 4849851,
+    "course_id": 37,
+    "chapter_id": 539441,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2008年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:11:02"
+  },
+  {
+    "paper_id": 4849852,
+    "course_id": 37,
+    "chapter_id": 539440,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2007年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:11:16"
+  },
+  {
+    "paper_id": 4849855,
+    "course_id": 37,
+    "chapter_id": 539439,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2006年电气工程师《（供配电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:11:30"
+  },
+  {
+    "paper_id": 4849858,
+    "course_id": 37,
+    "chapter_id": 803949,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2024年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:11:44"
+  },
+  {
+    "paper_id": 4849859,
+    "course_id": 37,
+    "chapter_id": 776708,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2023年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:11:58"
+  },
+  {
+    "paper_id": 4849861,
+    "course_id": 37,
+    "chapter_id": 703840,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2022年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:12:12"
+  },
+  {
+    "paper_id": 4849864,
+    "course_id": 37,
+    "chapter_id": 602499,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2021年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:12:26"
+  },
+  {
+    "paper_id": 4849865,
+    "course_id": 37,
+    "chapter_id": 524130,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2020年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:12:40"
+  },
+  {
+    "paper_id": 4849867,
+    "course_id": 37,
+    "chapter_id": 463817,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2019年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:12:54"
+  },
+  {
+    "paper_id": 4849872,
+    "course_id": 37,
+    "chapter_id": 247765,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2017年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:13:39"
+  },
+  {
+    "paper_id": 4849880,
+    "course_id": 37,
+    "chapter_id": 151346,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2016年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:14:40"
+  },
+  {
+    "paper_id": 4849882,
+    "course_id": 37,
+    "chapter_id": 119099,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2014年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:14:56"
+  },
+  {
+    "paper_id": 4849884,
+    "course_id": 37,
+    "chapter_id": 119100,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2013年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:15:10"
+  },
+  {
+    "paper_id": 4849886,
+    "course_id": 37,
+    "chapter_id": 539437,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2012年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:15:24"
+  },
+  {
+    "paper_id": 4849890,
+    "course_id": 37,
+    "chapter_id": 539436,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2011年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:15:38"
+  },
+  {
+    "paper_id": 4849891,
+    "course_id": 37,
+    "chapter_id": 539435,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2010年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:15:52"
+  },
+  {
+    "paper_id": 4849892,
+    "course_id": 37,
+    "chapter_id": 539434,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2009年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:16:06"
+  },
+  {
+    "paper_id": 4849895,
+    "course_id": 37,
+    "chapter_id": 539433,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2008年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:16:22"
+  },
+  {
+    "paper_id": 4849898,
+    "course_id": 37,
+    "chapter_id": 539432,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2007年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:16:47"
+  },
+  {
+    "paper_id": 4849900,
+    "course_id": 37,
+    "chapter_id": 539431,
+    "course_name": "供配电专业基础",
+    "year": null,
+    "title": "2006年电气工程师《（发输变电）专业基础》真题",
+    "question_count": 60,
+    "created_at": "2026-09-21 04:17:08"
+  }
+]
